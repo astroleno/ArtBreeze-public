@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "艺息ArtBreeze",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "让等待，也值得被看见。",
   "permissions": [
     "activeTab",
